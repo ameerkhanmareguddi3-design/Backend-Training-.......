@@ -1,0 +1,48 @@
+.details-container{
+    display: flex;
+    gap: 50px;
+
+    padding: 50px;
+
+    align-items: center;
+}
+
+.details-container img{
+    width: 450px;
+    border-radius: 10px;
+}
+
+.details-content h1{
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.details-content h2{
+    color: green;
+    margin-bottom: 20px;
+}
+
+.details-content p{
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.details-content button{
+    padding: 15px 40px;
+
+    border: none;
+
+    background: black;
+    color: white;
+
+    font-size: 18px;
+
+    border-radius: 5px;
+
+    cursor: pointer;
+}
+
+.details-content button:hover{
+    background: gold;
+    color: black;
+}
